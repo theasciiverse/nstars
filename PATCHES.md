@@ -74,3 +74,13 @@ they come near.
 - **How to play it, at the top of README.md.** A short note on installing and
   starting it with av, or from a release archive; the original text follows
   unchanged.
+
+- `asciiverse/win32/ncurses.h` names its strndup av_strndup (with a
+  #define), since llvm-mingw's string.h declares strndup and the static one
+  clashed with it (v2020.05.12-av.2, for the ARM64 build).
+
+- Windows ARM64 (aarch64-pc-windows-gnu, v2020.05.12-av.2): the same Windows build,
+  cross-compiled on Linux with llvm-mingw 20261202 (pinned by sha256) beside
+  the x64 MinGW build. No source change.
+- macOS archives in v2020.05.12-av.2 are carried over unchanged from v2020.05.12-av.1 (Mac
+  runners oversubscribed; no Mac-side change).
